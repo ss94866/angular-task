@@ -1,0 +1,34 @@
+/* To learn more about Typescript configuration file: https://www.typescriptlang.org/docs/handbook/tsconfig-json.html. */
+/* To learn more about Angular compiler options: https://angular.dev/reference/configs/angular-compiler-options. */
+{
+  "extends": "./tsconfig.json",
+  "compilerOptions": {
+    "outDir": "./out-tsc/app",
+    "types": [],
+    "baseUrl": ".",
+    "paths": {
+      "@/*": ["./*"],
+      "@/components/*": ["./components/*"],
+      "@/shared/*": ["./shared/*"],
+      "@/shared/core": ["./shared/core/index.ts"],
+      "@/shared/core/*": ["./shared/core/*"],
+      "@/shared/components/table/*": ["./components/table/*"],
+      "@/shared/components/button/*": ["./components/button/*"],
+      "@/shared/components/icon/*": ["./components/icon/*"],
+      "@/shared/components/card/*": ["./components/card/*"],
+      "@/shared/components/badge/*": ["./components/badge/*"],
+      "@/shared/components/pagination/*": ["./components/pagination/*"],
+      "@/shared/components/sheet/*": ["./components/sheet/*"],
+      "@/shared/components/button": ["./components/button/index.ts"],
+      "@/shared/components/icon": ["./components/icon/index.ts"]
+    }
+  },
+  "include": [
+    "src/**/*.ts",
+    "components/**/*.ts",
+    "shared/**/*.ts"
+  ],
+  "exclude": [
+    "src/**/*.spec.ts"
+  ]
+}
